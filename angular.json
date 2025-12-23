@@ -35,9 +35,12 @@
               "src/assets"
             ],
             "styles": [
+             "/home/labuser/Documents/TCSAngularDEC25/Bootstrap/node_modules/bootstrap/dist/css/bootstrap.css",
               "src/styles.css"
             ],
-            "scripts": []
+            "scripts": [
+              "/home/labuser/Documents/TCSAngularDEC25/Bootstrap/node_modules/bootstrap/dist/js/bootstrap.min.js"
+            ]
           },
           "configurations": {
             "production": {
@@ -94,12 +97,19 @@
               "src/assets"
             ],
             "styles": [
+             "/home/labuser/Documents/TCSAngularDEC25/Bootstrap/node_modules/bootstrap/dist/css/bootstrap.css",
               "src/styles.css"
             ],
-            "scripts": []
+            "scripts": [
+         "/home/labuser/Documents/TCSAngularDEC25/Bootstrap/node_modules/bootstrap/dist/js/bootstrap.min.js"
+
+            ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
